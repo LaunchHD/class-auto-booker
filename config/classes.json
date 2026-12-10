@@ -3,8 +3,8 @@
   "boxId": 24783,
   "recurring": [],
   "oneOff": [
-    { "date": "2026-12-06", "time": "19:30", "className": "Peach Plus One" },
-    { "date": "2026-12-09", "time": "09:30", "className": "LAB ABC: Arms Booty Core" },
-    { "date": "2026-12-10", "time": "09:30", "className": "Power" }
+    { "date": "2026-12-15", "time": "09:15", "className": "Power" },
+    { "date": "2026-12-16", "time": "09:30", "className": "LAB ABC: Arms Booty Core" },
+    { "date": "2026-12-18", "time": "09:45", "className": "Lift & Sip" }
   ]
 }
