@@ -3,8 +3,7 @@
   "boxId": 24783,
   "recurring": [],
   "oneOff": [
-    { "date": "2026-12-15", "time": "09:15", "className": "Power" },
-    { "date": "2026-12-16", "time": "09:30", "className": "LAB ABC: Arms Booty Core" },
-    { "date": "2026-12-18", "time": "09:45", "className": "Lift & Sip" }
+    { "date": "2026-12-20", "time": "19:30", "className": "EXTRA: THAILAND EDITION" },
+    { "date": "2026-12-22", "time": "09:15", "className": "Signature" }
   ]
 }
