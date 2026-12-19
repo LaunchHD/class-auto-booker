@@ -4,6 +4,7 @@
   "recurring": [],
   "oneOff": [
     { "date": "2026-12-20", "time": "19:30", "className": "EXTRA: THAILAND EDITION" },
-    { "date": "2026-12-22", "time": "09:15", "className": "Signature" }
+    { "date": "2026-12-22", "time": "09:15", "className": "Signature" },
+    { "date": "2026-12-24", "time": "09:30", "className": "LAB ABC: Arms Booty Core" }
   ]
 }
